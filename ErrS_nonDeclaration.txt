@@ -1,0 +1,17 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+let c,h,d:Int;
+let j:Float;
+BeginPg
+{a:= 0.6;
+a:= 5;
+a:= (+5);
+a:= (-5.9);
+h:=4;
+c:=5;
+d:=(c+6)+5*h-a;
+j:=2.9+7.6-a;
+ 
+}
+EndPg;

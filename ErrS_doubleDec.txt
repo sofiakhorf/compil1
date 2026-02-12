@@ -1,0 +1,14 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+
+let x,y : Float ;
+let x,y,z: Float ;
+let a,b :Int  ;
+let b :Float ;
+let a:Int ;
+
+BeginPg
+{
+}
+EndPg;

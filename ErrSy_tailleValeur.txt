@@ -1,0 +1,10 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+
+let h  :[Int;40000];
+
+BeginPg
+{
+}
+EndPg;

@@ -1,0 +1,19 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+
+let h :Int;
+let c:[Float;2];
+
+
+BeginPg
+{
+
+h[4]:=2; 
+c:=4.6;
+
+
+
+
+}
+EndPg;

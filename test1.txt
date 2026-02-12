@@ -1,0 +1,102 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+let A,H,b,v,i,j,e:Int; 
+let h  :[Int;4];
+let B  :[Int;7];
+let g :[Int;3];
+let c:[Float;2];
+let f:[Float;1];
+
+@define Const software:Int=(+7);
+@define Const software1:Float=(-7.5);
+@define Const software2:Int=7;
+@define Const software3:Float=7.5;
+
+BeginPg
+{
+
+{-- Partie Instruction --}
+h[1]:=2; 
+h[0]:=6;
+
+g[0]:=5+h[0];
+
+c[1]:=2.1; 
+c[0]:=6.4;
+f[0]:=2.1+c[1];
+
+
+e:=1;
+H:=4;
+b:=5;
+i:=1;
+v:=2;
+A:=2;
+B[6]:=H+3;
+B[5]:=(H+2)/(5*b-3) ;
+B[v+1*(1+i)]:=(H+2)/(5*b-3) ;
+B[2]:=(H+3)/((6-b)*(3));
+B[1]:=(((b+e)*(H+2))*3)/(b+2-(3*v));
+
+
+if(A+2> b) then 
+{
+A:=b-5;}
+else{
+H:=H-5;
+}
+
+if((H+2)/(5*b-3)> (((A+b)*(H+2))*3)/(b+2-(3*A))) then 
+{
+H:=b-5;}
+
+if(A+2> b AND e>(6+H)*e ) then 
+{
+H:=b-5;}
+
+
+if((A+2> b OR e>(6+H)*b )AND e<2) then 
+{
+H:=b-5;}
+
+if(A>b OR e>6 AND v<2) then 
+{
+H:=b-5;}
+
+for i from 1 to 16 step 2{
+H:=b-5;
+
+if(A>b OR e>6 AND e<2) then 
+{
+H:=b-5;}
+}
+
+do{
+H:=b-5;
+}while(v<2);
+
+do{
+H:=b-5;
+}while((A+2> b OR e>(6+H)*b )AND e<2);
+
+
+
+input(B[1]);
+input(B[1+2*2]);
+input(A);
+output("salut");
+output("salut",A);
+
+for i from 1 to 5 step 1 {
+    for j from 10 to 15 step 1 {
+        H:=b-5;
+        if(A > 100) then {
+            output("A est grand",A);
+        }
+    }
+}
+
+
+}
+EndPg;

@@ -1,0 +1,10 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+@define Const software : Int=(+3276);
+@define Const software1 : Float=(+3276.6);
+BeginPg
+{software:=567;
+software1:=567.9;
+}
+EndPg;

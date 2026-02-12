@@ -1,0 +1,14 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+let ci,hi,di,ai_non_a:Int;
+let jr,br_non_a:Float;
+BeginPg
+{
+hi:=4;
+ci:=5;
+di:=(ci+6)+5*hi-ai_non_a;
+jr:=2.9+7.6-br_non_a;
+ 
+}
+EndPg;

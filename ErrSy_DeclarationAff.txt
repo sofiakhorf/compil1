@@ -1,0 +1,11 @@
+MainPrgm L_software ;
+Var
+<!-Partie déclaration-!>
+
+
+
+@define Const software1:Int=(-7.5);
+@define Const software2:Float=7;
+
+BeginPg
+{
